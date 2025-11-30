@@ -1,0 +1,4 @@
+venv/
+flood_predictions_for_dashboard/
+__pycache__/
+*.tmp
